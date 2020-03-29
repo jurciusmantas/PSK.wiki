@@ -1,4 +1,4 @@
-### PSK Workflow receptas
+## PSK Workflow receptas
 
 0) Susikuriam task'ą atitinkamame projekte (DB, BACK, FRONT)
 1) Užsimetam save kaip asignee
@@ -7,4 +7,4 @@
 3) Prieš atiduodant PR įsitikinti, kad jūsų branche yra naujausias masteris
 4) Atiduoti PR
 
-## Kas review'ina, tas ir mergina (nebent konfliktuoja - tada jau reikėtų tas, kas darė taską mergina)
+### Kas review'ina, tas ir mergina (nebent konfliktuoja - tada jau reikėtų tas, kas darė taską mergina)
