@@ -9,6 +9,8 @@
 4) Atiduoti PR
      - Pakeisti label į "For Review" ir nustumti projekte į atitinkamą stulpelį
      - Sulinkinti taską su atitinkamu PR
+     - Užmesti reviewers ir asignees - visus
 
-### Kas review'ina, tas ir mergina (nebent konfliktuoja - tada jau reikėtų tas, kas darė taską mergina)
-- Sumerginus nepamiršti nuimti label'į nuo tasko ir nustumti projekte į stulpelį "Done"
+### Kas review'ina, tas ir mergina 
+     - nebent konfliktuoja - tada jau reikėtų tas, kas darė taską mergina
+     - Sumerginus nepamiršti nuimti label'į nuo tasko ir nustumti projekte į stulpelį "Done"
