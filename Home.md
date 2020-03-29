@@ -12,5 +12,5 @@
      - Užmesti reviewers ir asignees - visus
 
 ### Kas review'ina, tas ir mergina 
-     - nebent konfliktuoja - tada jau reikėtų tas, kas darė taską mergina
+     - nebent konfliktuoja - tada jau reikėtų mergint tam, kas darė taską
      - Sumerginus nepamiršti nuimti label'į nuo tasko ir nustumti projekte į stulpelį "Done"
